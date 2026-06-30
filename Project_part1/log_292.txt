@@ -1,0 +1,4 @@
+[2026-06-30 23:12:08.366] Sensor C Corrupted reading generated: -15
+[2026-06-30 23:12:08.452] Fallback decision triggered. No majority among valid readings. Fallback to previous altitude: 100m
+[2026-06-30 23:12:08.855] Fallback decision triggered. No majority among valid readings. Fallback to previous altitude: 100m
+[2026-06-30 23:12:08.856] SAFE MODE ACTIVATED: Consecutive reliability constraints breached. Reason: No majority found among sensor readings

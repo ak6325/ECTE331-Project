@@ -1,0 +1,5 @@
+[2026-06-30 23:22:09.152] Sensor B Corrupted reading generated: 215
+[2026-06-30 23:22:09.239] Fallback decision triggered. No majority among valid readings. Fallback to previous altitude: 100m
+[2026-06-30 23:22:09.672] Sensor B Failure: Hardware fault encountered on Sensor B
+[2026-06-30 23:22:09.674] Fallback decision triggered. No majority among valid readings. Fallback to previous altitude: 100m
+[2026-06-30 23:22:09.676] SAFE MODE ACTIVATED: Consecutive reliability constraints breached. Reason: No majority found among sensor readings

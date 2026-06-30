@@ -1,0 +1,36 @@
+[2026-06-30 23:27:38.161] Outlier detected. Outlier: Sensor B
+[2026-06-30 23:27:38.204] Majority decision reached. Final Altitude: 119m | Outlier: Sensor B
+[2026-06-30 23:27:38.606] Majority decision reached. Final Altitude: 119m
+[2026-06-30 23:27:39.010] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:27:39.011] Majority decision reached. Final Altitude: 121m | Outlier: Sensor C
+[2026-06-30 23:27:39.434] Sensor A Corrupted: -15
+[2026-06-30 23:27:39.438] Fallback decision triggered. No majority among valid readings. Fallback to: 121m
+[2026-06-30 23:27:39.842] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:27:40.249] Sensor A Failure: Hardware fault on Sensor A
+[2026-06-30 23:27:40.251] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:27:40.654] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:27:41.057] Sensor C Corrupted: -15
+[2026-06-30 23:27:41.059] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:27:41.060] Majority decision reached. Final Altitude: 119m | Outlier: Sensor C
+[2026-06-30 23:27:41.468] Majority decision reached. Final Altitude: 121m
+[2026-06-30 23:27:41.872] Sensor C Failure: Hardware fault on Sensor C
+[2026-06-30 23:27:41.875] Majority decision reached. Final Altitude: 119m
+[2026-06-30 23:27:42.279] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:27:42.682] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:27:43.085] Sensor A Corrupted: -15
+[2026-06-30 23:27:43.087] Outlier detected. Outlier: Sensor A
+[2026-06-30 23:27:43.088] Majority decision reached. Final Altitude: 119m | Outlier: Sensor A
+[2026-06-30 23:27:43.491] Sensor A Failure: Hardware fault on Sensor A
+[2026-06-30 23:27:43.492] Majority decision reached. Final Altitude: 121m
+[2026-06-30 23:27:43.894] Sensor C Corrupted: -15
+[2026-06-30 23:27:43.898] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:27:43.898] Majority decision reached. Final Altitude: 121m | Outlier: Sensor C
+[2026-06-30 23:27:44.302] Outlier detected. Outlier: Sensor A
+[2026-06-30 23:27:44.303] Majority decision reached. Final Altitude: 121m | Outlier: Sensor A
+[2026-06-30 23:27:44.705] Outlier detected. Outlier: Sensor A
+[2026-06-30 23:27:44.706] Majority decision reached. Final Altitude: 121m | Outlier: Sensor A
+[2026-06-30 23:27:45.108] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:27:45.108] Majority decision reached. Final Altitude: 119m | Outlier: Sensor C
+[2026-06-30 23:27:45.512] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:27:45.914] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:27:45.915] Majority decision reached. Final Altitude: 119m | Outlier: Sensor C

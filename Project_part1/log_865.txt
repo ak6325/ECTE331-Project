@@ -1,0 +1,32 @@
+[2026-06-30 23:33:08.695] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:33:09.186] Sensor A Corrupted: -15
+[2026-06-30 23:33:09.209] Sensor B Failure: Hardware fault on Sensor B
+[2026-06-30 23:33:09.225] Fallback decision triggered. No majority among valid readings. Fallback to: 120m
+[2026-06-30 23:33:09.627] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:33:10.030] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:33:10.438] Majority decision reached. Final Altitude: 119m
+[2026-06-30 23:33:10.846] Outlier detected. Outlier: Sensor A
+[2026-06-30 23:33:10.847] Majority decision reached. Final Altitude: 121m | Outlier: Sensor A
+[2026-06-30 23:33:11.251] Majority decision reached. Final Altitude: 119m
+[2026-06-30 23:33:11.653] Sensor B Corrupted: 215
+[2026-06-30 23:33:11.656] Outlier detected. Outlier: Sensor B
+[2026-06-30 23:33:11.656] Majority decision reached. Final Altitude: 119m | Outlier: Sensor B
+[2026-06-30 23:33:12.059] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:33:12.060] Majority decision reached. Final Altitude: 121m | Outlier: Sensor C
+[2026-06-30 23:33:12.464] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:33:12.469] Majority decision reached. Final Altitude: 121m | Outlier: Sensor C
+[2026-06-30 23:33:12.878] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:33:13.280] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:33:13.282] Majority decision reached. Final Altitude: 121m | Outlier: Sensor C
+[2026-06-30 23:33:13.686] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:33:13.687] Majority decision reached. Final Altitude: 121m | Outlier: Sensor C
+[2026-06-30 23:33:14.090] Sensor C Failure: Hardware fault on Sensor C
+[2026-06-30 23:33:14.092] Majority decision reached. Final Altitude: 121m
+[2026-06-30 23:33:14.494] Outlier detected. Outlier: Sensor B
+[2026-06-30 23:33:14.495] Majority decision reached. Final Altitude: 119m | Outlier: Sensor B
+[2026-06-30 23:33:14.900] Sensor A Failure: Hardware fault on Sensor A
+[2026-06-30 23:33:14.905] Fallback decision triggered. No majority among valid readings. Fallback to: 119m
+[2026-06-30 23:33:15.308] Sensor A Corrupted: -15
+[2026-06-30 23:33:15.309] Sensor B Corrupted: 215
+[2026-06-30 23:33:15.311] Fallback decision triggered. No majority among valid readings. Fallback to: 119m
+[2026-06-30 23:33:15.313] SAFE MODE ACTIVATED: No majority found among sensor readings

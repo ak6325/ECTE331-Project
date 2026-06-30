@@ -1,0 +1,14 @@
+[2026-06-30 23:26:29.472] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:26:29.962] Sensor A Corrupted: 215
+[2026-06-30 23:26:30.001] Outlier detected. Outlier: Sensor A
+[2026-06-30 23:26:30.004] Majority decision reached. Final Altitude: 119m | Outlier: Sensor A
+[2026-06-30 23:26:30.406] Sensor B Corrupted: -15
+[2026-06-30 23:26:30.408] Outlier detected. Outlier: Sensor B
+[2026-06-30 23:26:30.408] Majority decision reached. Final Altitude: 120m | Outlier: Sensor B
+[2026-06-30 23:26:30.813] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:26:30.814] Majority decision reached. Final Altitude: 119m | Outlier: Sensor C
+[2026-06-30 23:26:31.220] Sensor A Failure: Hardware fault on Sensor A
+[2026-06-30 23:26:31.226] Fallback decision triggered. No majority among valid readings. Fallback to: 119m
+[2026-06-30 23:26:31.635] Sensor A Corrupted: -15
+[2026-06-30 23:26:31.636] Fallback decision triggered. No majority among valid readings. Fallback to: 119m
+[2026-06-30 23:26:31.637] SAFE MODE ACTIVATED: No majority found among sensor readings

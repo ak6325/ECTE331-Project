@@ -1,0 +1,33 @@
+[2026-06-30 23:26:01.412] Majority decision reached. Final Altitude: 121m
+[2026-06-30 23:26:01.944] Outlier detected. Outlier: Sensor A
+[2026-06-30 23:26:01.946] Majority decision reached. Final Altitude: 121m | Outlier: Sensor A
+[2026-06-30 23:26:02.355] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:26:02.758] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:26:03.159] Majority decision reached. Final Altitude: 121m
+[2026-06-30 23:26:03.563] Majority decision reached. Final Altitude: 119m
+[2026-06-30 23:26:03.972] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:26:03.973] Majority decision reached. Final Altitude: 119m | Outlier: Sensor C
+[2026-06-30 23:26:04.377] Outlier detected. Outlier: Sensor A
+[2026-06-30 23:26:04.378] Majority decision reached. Final Altitude: 119m | Outlier: Sensor A
+[2026-06-30 23:26:04.781] Majority decision reached. Final Altitude: 121m
+[2026-06-30 23:26:05.208] Sensor B Corrupted: 215
+[2026-06-30 23:26:05.210] Outlier detected. Outlier: Sensor B
+[2026-06-30 23:26:05.211] Majority decision reached. Final Altitude: 119m | Outlier: Sensor B
+[2026-06-30 23:26:05.617] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:26:06.023] Outlier detected. Outlier: Sensor B
+[2026-06-30 23:26:06.025] Majority decision reached. Final Altitude: 121m | Outlier: Sensor B
+[2026-06-30 23:26:06.432] Outlier detected. Outlier: Sensor B
+[2026-06-30 23:26:06.434] Majority decision reached. Final Altitude: 121m | Outlier: Sensor B
+[2026-06-30 23:26:06.839] Sensor C Failure: Hardware fault on Sensor C
+[2026-06-30 23:26:06.843] Fallback decision triggered. No majority among valid readings. Fallback to: 121m
+[2026-06-30 23:26:07.256] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:26:07.257] Majority decision reached. Final Altitude: 119m | Outlier: Sensor C
+[2026-06-30 23:26:07.659] Sensor A Corrupted: -15
+[2026-06-30 23:26:07.660] Fallback decision triggered. No majority among valid readings. Fallback to: 119m
+[2026-06-30 23:26:08.062] Sensor A Failure: Hardware fault on Sensor A
+[2026-06-30 23:26:08.064] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:26:08.468] Outlier detected. Outlier: Sensor C
+[2026-06-30 23:26:08.469] Majority decision reached. Final Altitude: 121m | Outlier: Sensor C
+[2026-06-30 23:26:08.873] Majority decision reached. Final Altitude: 120m
+[2026-06-30 23:26:09.275] Sensor B Failure: Hardware fault on Sensor B
+[2026-06-30 23:26:09.278] Majority decision reached. Final Altitude: 120m

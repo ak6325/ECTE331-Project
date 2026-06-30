@@ -1,0 +1,11 @@
+[2026-06-30 23:22:12.838] Sensor A Failure: Hardware fault encountered on Sensor A
+[2026-06-30 23:22:12.902] Fallback decision triggered. No majority among valid readings. Fallback to previous altitude: 100m
+[2026-06-30 23:22:13.347] Sensor A Corrupted reading generated: -15
+[2026-06-30 23:22:13.350] Sensor C Corrupted reading generated: -15
+[2026-06-30 23:22:13.352] Outlier detected. Outlier: Sensor B
+[2026-06-30 23:22:13.364] Majority decision reached. Final Altitude: -15m | Outlier: Sensor B
+[2026-06-30 23:22:13.766] Sensor C Corrupted reading generated: -15
+[2026-06-30 23:22:13.770] Fallback decision triggered. No majority among valid readings. Fallback to previous altitude: -15m
+[2026-06-30 23:22:14.171] Sensor B Corrupted reading generated: -15
+[2026-06-30 23:22:14.174] Fallback decision triggered. No majority among valid readings. Fallback to previous altitude: -15m
+[2026-06-30 23:22:14.176] SAFE MODE ACTIVATED: Consecutive reliability constraints breached. Reason: No majority found among sensor readings
