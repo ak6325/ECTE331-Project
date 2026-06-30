@@ -8,6 +8,12 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Random;
 
+/**
+ * Main navigation controller for the Fault-Tolerant Autonomous Drone system.
+ * Implements Triple Modular Redundancy (TMR) and reliability monitoring.
+ * * @author Student
+ * @version 1.0
+ */
 public class DroneNavigationSystem {
     private static final int VALID_MIN = 0;
     private static final int VALID_MAX = 200;
@@ -17,6 +23,10 @@ public class DroneNavigationSystem {
     private int consecutiveFailures = 0;
     private final Random random = new Random();
 
+    /**
+     * Entry point for the simulation.
+     * @param args Command line arguments.
+     */
     public static void main(String[] args) {
         logFileName = "log_" + new Random().nextInt(1000) + ".txt";
         DroneNavigationSystem system = new DroneNavigationSystem();
@@ -36,6 +46,11 @@ public class DroneNavigationSystem {
         }
     }
 
+    /**
+     * Executes a single navigation cycle, processing sensor readings,
+     * determining altitude via TMR, and handling reliability monitoring.
+     * @throws SystemReliabilityException if consecutive failures exceed the safety threshold.
+     */
     public void processNavigationStep() throws SystemReliabilityException {
         Integer[] readings = new Integer[3];
         boolean[] isValid = new boolean[3];
@@ -68,7 +83,6 @@ public class DroneNavigationSystem {
         Integer votedAltitude = null;
         String outlierMsg = "";
 
-        // TMR Logic: Now uses a smaller tolerance to increase matching probability
         if (isValid[0] && isValid[1] && Math.abs(readings[0] - readings[1]) <= 1) {
             votedAltitude = readings[0];
             if (isValid[2] && Math.abs(readings[2] - votedAltitude) > 1) outlierMsg = "Outlier: Sensor C";
@@ -100,12 +114,16 @@ public class DroneNavigationSystem {
         }
     }
 
+    /**
+     * Simulates random sensor behavior and fault injection.
+     * @param sensorId The name of the sensor being read.
+     * @return A valid altitude reading.
+     * @throws SensorReadException if a hardware fault occurs.
+     */
     private int readSensor(String sensorId) throws SensorReadException {
         int chance = random.nextInt(100);
         int baselineValue = 120;
 
-        // UPDATED: Reduced failure probability (0-4) and corruption (5-9) 
-        // to keep the system running longer for your report.
         if (chance < 5) { 
             throw new SensorReadException("Hardware fault on " + sensorId);
         } else if (chance < 10) {
@@ -115,11 +133,15 @@ public class DroneNavigationSystem {
             logEvent(msg);
             return corruptedValue;
         } else {
-            // UPDATED: Tighter range to ensure sensors "match" more often
             return baselineValue + (random.nextInt(3) - 1); 
         }
     }
 
+    /**
+     * Manages failure counters and triggers SAFE MODE.
+     * @param reason The reason for failure.
+     * @throws SystemReliabilityException if thresholds are exceeded.
+     */
     private void handleFailure(String reason) throws SystemReliabilityException {
         consecutiveFailures++;
         if (consecutiveFailures >= 2) {
@@ -130,6 +152,10 @@ public class DroneNavigationSystem {
         }
     }
 
+    /**
+     * Appends a timestamped log entry to the current run's log file.
+     * @param message The event description to log.
+     */
     private void logEvent(String message) {
         String timestamp = LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss.SSS"));
         try (FileWriter fw = new FileWriter(logFileName, true);
